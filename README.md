@@ -51,12 +51,12 @@ I'm a Kenyan **Full-Stack Developer** and **Economics & Statistics** graduate pa
 ---
 ## **📈 GitHub Stats & Contributions:**
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Fredrickmureti&show_icons=true&theme=radical" width="49%" alt="GitHub Stats">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Fredrickmureti&show_icons=true&theme=radical" width="49%" alt="GitHub Stats">
   <img src="https://streak-stats.demolab.com/?user=Fredrickmureti&theme=radical&disable_animations=true" width="49%" alt="GitHub Streak Stats">
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fredrickmureti&layout=compact&theme=radical" width="49%" alt="Top Languages">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Fredrickmureti&layout=compact&theme=radical" width="49%" alt="Top Languages">
 </p>
 ---
 
