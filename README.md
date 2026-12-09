@@ -49,7 +49,6 @@ I'm a Kenyan **Full-Stack Developer** and **Economics & Statistics** graduate pa
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=flat-square)  
 
 ---
-
 ## **📈 GitHub Stats & Contributions:**
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Fredrickmureti&show_icons=true&theme=radical" width="49%" alt="GitHub Stats">
