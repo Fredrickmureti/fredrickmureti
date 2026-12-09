@@ -50,16 +50,15 @@ I'm a Kenyan **Full-Stack Developer** and **Economics & Statistics** graduate pa
 
 ---
 
-## **📈 GitHub Stats & Contributions:**  
-<p align="center">  
-  <img src="https://vercel.app" width="49%">  
-  <img src="https://demolab.com" width="49%">  
-</p>  
-
-<p align="center">  
-  <img src="https://vercel.app" width="49%">  
+## **📈 GitHub Stats & Contributions:**
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" width="49%" alt="GitHub Stats">
+  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=radical&disable_animations=true" width="49%" alt="GitHub Streak Stats">
 </p>
 
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" width="49%" alt="Top Languages">
+</p>
 ---
 
 ### **⚡ Fun Fact:**  
